@@ -9,8 +9,6 @@
   <a href="https://aashishharishchandre.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/aashish-harishchandre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://lexicon-writer.pages.dev/"><img src="https://img.shields.io/badge/Lexicon-1e293b?style=for-the-badge&logo=bookstack&logoColor=white" alt="Lexicon" /></a>
-  <a href="https://github.com/AashishH15/Lexicon"><img src="https://img.shields.io/github/stars/AashishH15/Lexicon?style=for-the-badge&color=1f2937&labelColor=0d1117" alt="Lexicon Stars" /></a>
-  <a href="https://github.com/AashishH15/Lexicon/releases"><img src="https://img.shields.io/github/downloads/AashishH15/Lexicon/total?style=for-the-badge&color=1f2937&labelColor=0d1117" alt="Lexicon Downloads" /></a>
 </p>
 
 - **Now:** Researching autonomy & control at DRIFT (NASA USRC / Blue Skies finalist) and D-CYPHER Lab at MSU.
