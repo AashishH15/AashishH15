@@ -81,3 +81,12 @@
     </td>
   </tr>
 </table>
+
+### My Stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview stats" />
+  <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/languages.svg#gh-dark-mode-only" alt="GitHub language stats" />
+  <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-light-mode-only" alt="GitHub overview stats" />
+  <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/languages.svg#gh-light-mode-only" alt="GitHub language stats" />
+</p>
