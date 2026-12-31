@@ -10,8 +10,6 @@
   <a href="https://lexicon-writer.pages.dev/"><img src="https://img.shields.io/badge/Lexicon-1e293b?style=for-the-badge&logo=bookstack&logoColor=white" alt="Lexicon" /></a>
 </p>
 
-<a href="https://github.com/AashishH15?tab=repositories"><img src="https://img.shields.io/github/stars/AashishH15?style=for-the-badge&logo=github&logoColor=white&label=Total%20Stars&labelColor=555555&color=9366ff" alt="Total Stars" /></a>
-
 - **Now:** Researching autonomy & control at DRIFT (NASA USRC / Blue Skies finalist) and D-CYPHER Lab at MSU.
 - **Shipping:** Lexicon `v0.11.0` stable + official Chrome/Firefox extensions.
 - **Next:** Finishing my M.S. in May 2027 — open to robotics, autonomy, and applied AI roles in industry or research.
@@ -93,6 +91,6 @@
 ## Reach Out
 
 <p align="left">
-  <a href="mailto:aashish0415@gmail.com"><img src="https://img.shields.io/badge/gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aashish" /></a>
+  <a href="mailto:aashish0415@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aashish" /></a>
   <a href="https://www.linkedin.com/in/aashish-harishchandre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
