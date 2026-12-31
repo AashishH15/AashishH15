@@ -91,6 +91,6 @@
 ## Reach Out
 
 <p align="left">
-  <a href="mailto:aashish0415@gmail.com"><img src="https://img.shields.io/badge/aashish0415%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aashish" /></a>
+  <a href="mailto:aashish0415@gmail.com"><img src="https://img.shields.io/badge/gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aashish" /></a>
   <a href="https://www.linkedin.com/in/aashish-harishchandre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
