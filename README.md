@@ -7,7 +7,6 @@
 
 <p align="left">
   <a href="https://aashishharishchandre.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/aashish-harishchandre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://lexicon-writer.pages.dev/"><img src="https://img.shields.io/badge/Lexicon-1e293b?style=for-the-badge&logo=bookstack&logoColor=white" alt="Lexicon" /></a>
 </p>
 
@@ -15,7 +14,7 @@
 - **Shipping:** Lexicon `v0.11.0` stable + official Chrome/Firefox extensions.
 - **Next:** Finishing my M.S. in May 2027 — open to robotics, autonomy, and applied AI roles in industry or research.
 
-### Tech Stack
+## Tech Stack
 
 <table>
   <tr>
@@ -80,11 +79,18 @@
   </tr>
 </table>
 
-### My Stats
+## My Stats
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview stats" />
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/languages.svg#gh-dark-mode-only" alt="GitHub language stats" />
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-light-mode-only" alt="GitHub overview stats" />
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/languages.svg#gh-light-mode-only" alt="GitHub language stats" />
+</p>
+
+## Reach Out
+
+<p align="left">
+  <a href="mailto:aashish0415@gmail.com"><img src="https://img.shields.io/badge/aashish0415%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aashish" /></a>
+  <a href="https://www.linkedin.com/in/aashish-harishchandre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
