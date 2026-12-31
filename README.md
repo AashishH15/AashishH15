@@ -84,7 +84,7 @@
 
 ### My Stats
 
-<p align="center">
+<p align="left">
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview stats" />
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/languages.svg#gh-dark-mode-only" alt="GitHub language stats" />
   <img src="https://raw.githubusercontent.com/AashishH15/github-stats/generated/overview.svg#gh-light-mode-only" alt="GitHub overview stats" />
